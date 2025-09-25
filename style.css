@@ -1,0 +1,946 @@
+.questrial-regular {
+  font-family: "Questrial", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+     font-family: "Questrial", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+}
+
+body {
+    background: #f9f9f9;
+    color: #333;
+    overflow-x: hidden; /* hides only horizontal scroll */
+    overflow-y: auto;   /* allows vertical scroll */
+}
+
+
+.hero-container {
+     background-image: 
+        linear-gradient(rgba(78, 78, 78, 0.5), rgba(78, 78, 78, 0.5)),
+        url('loan.jpg');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 30px;
+    min-height: 39em;  /* allows it to grow */
+  height: auto;
+   align-items: center;
+}
+
+.header {
+    /* display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    bottom: 13px;
+     */
+    display: flex;
+  justify-content: space-between; /* logo left, nav/hamburger right */
+  align-items: center;
+  padding: 0 5rem;
+  /* background: #fff; */
+  position: relative;
+}
+
+/* hamburger */
+.logo img {
+  height: 70px;
+  display: block;
+}
+
+/* Desktop Nav - Keep it as is for larger screens */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  font-weight: bold;
+  background-color: white;
+  padding: 9px;
+  border-radius: 5px;
+}
+
+/* Hamburger - Hidden by default on desktop */
+.hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+}
+
+/* Mobile menu - Hidden by default */
+.mobile-menu {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 10px 20px;
+  z-index: 1000;
+}
+
+.mobile-menu a {
+  margin: 8px 0;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+}
+.contact-link{
+font-weight: bold;
+}
+
+/* .btn{
+  background-color: white;
+  height: 30px;
+  width: 120px;
+  border-radius: 5px;
+  display: flex;
+  align-items: center;
+  text-align: center;
+  font-weight: bold;
+  padding-left: 5px;
+   margin-left: 5px;
+} */
+
+/* Hamburger hidden on desktop */
+/* .hamburger {
+  display: none;
+  font-size: 28px;
+  cursor: pointer;
+  user-select: none;
+} */
+
+/* Mobile menu hidden initially */
+/* .mobile-menu {
+  display: none;
+  flex-direction: column;
+  position: absolute;
+  top: 70px;
+  right: 20px;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+  padding: 10px 20px;
+  z-index: 1000;
+} */
+
+/* .mobile-menu a {
+  margin: 8px 0;
+  text-decoration: none;
+  color: #333;
+  font-weight: 600;
+} */
+
+/* --- Responsive: Mobile (≤480px) --- */
+@media (max-width: 480px) {
+  /* HIDE the desktop nav and SHOW the hamburger icon */
+  .nav-links {
+    display: none;
+  }
+  .hamburger {
+    display: block;
+  }
+  
+  /* Logo adjustment */
+  .logo {
+    margin-left: -5px; /* Adjust this value to move the logo left */
+  }
+
+  /* Header padding for a tighter look */
+  .header {
+    padding: 0 1rem;
+  }
+}
+
+.logo {
+   height: 4em;
+  position: static;
+}
+
+/* .get-in-touch {
+    padding: 10px 20px;
+    background: #000;
+    color: white;
+    border: none;
+    border-radius: 5px;
+} */
+
+.hero-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 35px;
+    /* position: relative;
+    bottom: 40px; */
+}
+
+.hero-text {
+    max-width: 50%;
+     /* position: relative;
+    bottom: 10px; */
+  padding-left: 80px; 
+}
+
+h1{
+    /* font-weight: 800;
+    font-size: 4em;
+    position: relative;
+    left: 1.25em;
+    line-height: 1.2em;
+    letter-spacing: 0.03em; */
+   font-weight: 800;
+  font-size: 4em;
+  line-height: 1.2em;
+  letter-spacing: 0.03em;
+  margin: 0 0 8px 0;   /* 8px gap between h1 and p */
+  text-align: left;
+}
+
+p{
+    margin: 0 0 1em;
+  line-height: 1.6;
+}
+
+.hero-text p {
+  text-align: left;  /* or center if you prefer */
+  /* margin-bottom: 500px;   desktop */
+}
+
+.hero-text h1 span {
+    color: #c5f86d; /* Highlight color */
+    font-weight: 900;
+}
+
+/* .hero-form {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 20px;
+    border-radius: 8px;
+    color: black;
+}
+
+.hero-form input {
+    padding: 10px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.hero-form button {
+    padding: 10px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+} */
+ .form-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+}
+
+form {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 400px;
+    width: 100%;
+    margin: auto;
+   min-height: 27em; /* keeps baseline height */
+  height: auto;
+}
+
+#name, #phone, #email{
+    background-color: #EBEBEB;
+}
+
+label {
+    display: block;
+    font-weight: bold;
+    font-size: 16px;
+    line-height: 1.6;
+    margin-bottom: 8px;
+    color: #333;
+    letter-spacing: 0.5px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    line-height: 1.5;
+    background: #f5f5f5;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    margin-bottom: 20px;
+    color: #dadada;
+    font-weight: bold;
+    letter-spacing: 0.5px;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    background-color: black;
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-transform: uppercase;
+}
+button:hover {
+    background-color: #333;
+}
+
+/* Auto scroll */
+.banks-scroll {
+  overflow: hidden;
+  white-space: nowrap;
+  background: #fff;
+  padding: 18px 0;
+}
+
+.logos {
+  display: inline-flex;
+  animation: scroll 8s linear infinite;
+}
+
+.logos img {
+  height: 30px;
+  max-width: 120px;      /* prevents super wide logos */
+  width: auto;
+  margin: 0 40px;
+  object-fit: contain;
+}
+
+
+@keyframes scroll {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+.banks {
+    display: flex;
+    justify-content: space-around;
+    padding: 30px;
+    background: #fff;
+}
+
+.why-us {
+  text-align: center;
+  padding: 60px 20px;
+}
+
+.why-us h2 {
+  font-size: 2.25rem;
+  margin-bottom: 40px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+/* container centers inline-block children */
+.features {
+  text-align: center;
+   display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  /* optional gap — uses margin on cards instead */
+}
+
+/* make cards inline-block so they center as a group */
+.feature-card {
+  flex: 1 1 280px;
+  max-width: 320px;
+  /* display: inline-block; */
+  vertical-align: top;       /* aligns top edges */
+  /* width: 300px;              fixed card width */
+  /* margin: 0 18px 28px;      horizontal spacing + bottom spacing for wrap */
+  padding: 30px 22px;
+  border-radius: 12px;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+  background: #fff;
+  text-align: center;        /* center contents */
+  transition: transform 0.28s ease, box-shadow 0.28s ease;
+  /* height: 280px; */
+}
+
+.feature-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 14px 30px rgba(0,0,0,0.12);
+}
+
+/* circle icon */
+/* .feature-card .icon {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  background: #eaeaea;
+  display: block;
+  margin: 0 auto 18px;
+} */
+
+.feature-card .icon {
+  width: 80px;
+  height: 80px;
+  margin: 0 auto 18px;
+}
+
+.feature-card .icon img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+}
+
+
+/* black line: inline-block so width transitions expand symmetrically */
+.feature-card .line {
+  display: inline-block;
+  height: 6px;
+  width: 56px;                       /* initial width */
+  background: #111;
+  border-radius: 4px;
+  margin: 0 auto 18px;
+  transition: width 420ms cubic-bezier(.4,0,.2,1); /* ease-in-out like */
+}
+
+/* expanded on hover (stays centered because it's inline-block) */
+.feature-card:hover .line {
+  width: 120px;                      /* expanded width */
+}
+
+.feature-card h3 {
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin-top: 25px;
+  letter-spacing: 0.5px;
+}
+
+.feature-card p {
+ position: static;     /* reset the global relative+left */
+  left: auto;           /* clear the offset */
+  text-align: center;   /* center the text */
+  margin-top: 13px;
+  color: #666;
+  font-size: 0.95rem;
+  letter-spacing: 0.4px;
+}
+
+/* Responsive: stack cards on small screens */
+@media (max-width: 720px) {
+  .feature-card {
+    display: block;       /* full-width stacked cards */
+    width: 100%;
+    max-width: 280px;
+    margin: 0 auto 22px;
+      margin-bottom: 8px; /* extra control if you want tighter spacing */
+    min-height: 200px;   /* smaller height so cards aren’t too tall */
+  }
+}
+
+
+/* Testimonials */
+
+/* Basic reset */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root{
+  --accent: #f7f7f7;
+  --bubble-gray: #cfcfcf;
+  --text: #222;
+  --muted: #6b6b6b;
+}
+
+/* body { font-family: "Helvetica Neue", Arial, sans-serif; color: var(--text); } */
+
+/* Section background (loan2.jpg should be in same folder) */
+.testimonial-section{
+  background-image: url('loan2.webp');
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  padding: 80px 0;
+  display: flex;
+  justify-content: center;
+  min-height: 27em; /* optional starting size */
+  height: auto;
+}
+
+/* Carousel container */
+.carousel {
+  width: 90%;
+  max-width: 1200px;
+  position: relative;
+  overflow: visible;
+}
+
+/* Viewport hides overflowing slides */
+.viewport {
+  overflow: hidden;
+  border-radius: 6px;
+}
+
+/* Slide track */
+.slides {
+  display: flex;
+  transition: transform 0.6s cubic-bezier(.2,.9,.2,1);
+}
+
+/* Single slide: shows 2 testimonial blocks side-by-side */
+.slide {
+  flex: 0 0 100%;
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  align-items: center;
+  padding: 0px 0;
+  min-height: 50px;
+}
+
+/* Left / right testimonial block */
+.testimonial-block {
+  width: 48%;
+  display: flex;
+  flex: 0 0 35%; 
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* Speech bubble base */
+.bubble {
+  position: relative;
+  padding: 30px 34px;
+  border-radius: 14px;
+  font-size: 15px;
+  line-height: 1.5;
+  box-shadow: 0 10px 20px rgba(0,0,0,0.18);
+  width: 90%;
+}
+
+/* CSS variable for pseudo-triangle color */
+.bubble { --bubble-bg: #fff; background: var(--bubble-bg); color: var(--text); }
+.bubble.white { --bubble-bg: #fff; background: var(--bubble-bg); color: var(--text); }
+.bubble.gray  { --bubble-bg: var(--bubble-gray); background: var(--bubble-bg); color: var(--text); }
+
+/* triangle pointer centered below bubble */
+.bubble::after {
+  content: "";
+  position: absolute;
+  left: 15%;
+  transform: translateX(-50%);
+  bottom: -16px;
+  border-width: 16px 14px 0;
+  border-style: solid;
+  border-color: var(--bubble-bg) transparent transparent;
+  width: 0;
+  height: 0;
+}
+
+/* small profile card below each bubble */
+.profile-card {
+  margin-top: 48px;
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: rgba(255,255,255,0.95);
+  padding: 8px 12px;
+  border-radius: 10px;
+  box-shadow: 0 6px 14px rgba(0,0,0,0.12);
+}
+
+/* avatar circle */
+.avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: linear-gradient(135deg,#ddd,#bbb);
+  flex: 0 0 44px;
+}
+
+/* name + role */
+.meta .name { font-weight: 700; font-size: 14px; }
+.meta .role { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+/* arrows */
+.arrow {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: rgba(191, 191, 191, 0.95);
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  box-shadow: 0 8px 18px rgba(0,0,0,0.18);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 22px;
+  cursor: pointer;
+  z-index: 5;
+}
+
+.arrow.prev { left: 8px; }
+.arrow.next { right: 8px; }
+
+.arrow:focus { outline: 3px solid rgba(0,0,0,0.12); }
+
+/* responsive: stack testmonials on small screens */
+@media (max-width: 880px) {
+  .slide { flex-direction: column; padding: 28px; gap: 18px; min-height: auto; }
+  .testimonial-block { width: 100%; }
+  .bubble { font-size: 14px; }
+  .profile-card { align-self: flex-start; }
+  .arrow.prev { left: 4px; }
+  .arrow.next { right: 4px; }
+}
+
+@media (max-width: 480px) {
+  .bubble { padding: 16px; font-size: 13px; border-radius: 10px; }
+  .avatar { width: 36px; height: 36px; }
+  .profile-card { padding: 6px 10px; gap: 8px; }
+}
+
+
+/* Footer */
+.footer {
+  background-color: #3d3b4f; /* dark slate */
+  padding: 30px 40px;
+  color: #f5f5f5;
+}
+
+.footer-container {
+  max-width: 1200px;
+  min-height: 125px; /* allows growth */
+  height: auto;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+
+}
+
+/* Left side (logo) */
+.footer-left .footer-logo {
+  width: 180px;       /* adjust size as needed */
+  height: auto;
+  object-fit: contain;
+}
+
+/* Right side */
+/* .footer-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 15px;
+  font-weight: 600;
+  color: #ccc;
+}
+
+.footer-right p {
+  margin: 90px;
+  margin-bottom: 10px;
+  margin-top: 11px;
+   font-weight:bold;
+  letter-spacing: 0.05em;
+} */
+ .footer-right {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.footer-right p {
+  margin: 0;   /* let gap handle spacing */
+}
+
+
+.footer-right a {
+  color: #ccc;
+  text-decoration: none;
+  transition: color 0.3s;
+  font-weight:bold;
+  letter-spacing: 0.05em;
+}
+
+.footer-right a:hover {
+  color: #ffffff;
+}
+
+/* Responsive: Stack on small screens */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 15px;
+  }
+
+  .footer-left .footer-logo {
+    width: 120px;
+  }
+}
+
+/* Mobile (≤480px) Hero Section Layout */
+@media (max-width: 480px) {
+  .hero-content {
+    flex-direction: column;    /* stack vertically */
+    align-items: center;       /* center horizontally */
+    text-align: left;        /* center text */
+    gap: 25px;                 /* spacing between text and form */
+  }
+
+  .hero-text {
+    max-width: 100%;
+    padding-left: 0;           /* remove left spacing */
+  }
+
+  .hero-text h1 {
+    font-size: 2em;
+    margin-bottom: 10px;
+  }
+
+  .hero-text p {
+    font-size: 0.95em;
+    margin-bottom: 15px;
+  }
+
+  .hero-form {
+    width: 100%;
+    max-width: 380px;          /* keeps form neat in center */
+    margin: 0 auto;            /* center align */
+    padding: 20px;
+  }
+   .nav-links {
+    display: none;  /* hide desktop nav */
+  }
+  .header {
+    padding: 0 0.8rem;        /* tighter padding on mobile */
+  }
+
+  .logo img {
+    height: 54px;             /* slightly smaller logo for mobile */
+
+  }
+
+  .hamburger {
+    margin-left: auto;        /* pushes hamburger to far right */
+  }
+}
+
+
+/* Testimonial Mobile */
+@media (max-width: 480px) {
+  .testimonial-section {
+    padding: 20px 5px;
+    min-height: auto;
+  }
+
+  .slide {
+    justify-content: center;
+  }
+
+  .testimonial-block {
+    flex: 0 0 100%;
+    max-width: 360px;
+    margin: 0 auto;
+  }
+
+  /* Hide the 2nd review inside each slide */
+  .slide .testimonial-block:nth-child(2) {
+    display: none;
+  }
+
+  /* Bubble styling */
+  .bubble {
+    padding: 18px 20px;
+    font-size: 14px;
+    line-height: 1.5;
+    border-radius: 12px;
+  }
+  .bubble::after {
+    bottom: -12px;
+    border-width: 12px 10px 0;
+    left: 18%;
+    transform: translateX(-50%);
+  }
+
+  /* Profile card */
+  .profile-card {
+    margin-top: 24px;
+    padding: 8px 12px;
+  }
+
+  .avatar {
+    width: 44px;
+    height: 44px;
+    flex: 0 0 44px;
+  }
+  .meta .name { font-size: 14px; }
+  .meta .role { font-size: 12px; }
+
+  /* Arrows touch corners */
+  .arrow {
+    width: 44px;
+    height: 44px;
+    font-size: 20px;
+  }
+  .arrow.prev { left: 0; }
+  .arrow.next { right: 0; }
+}
+
+/* privacy mobile */
+/* Section background */
+.privacy-section {
+  padding: 10px 10px;
+  background: #f9f9f9;
+  margin: 70px 0;   
+}
+
+/* Container */
+.privacy-container {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 40px;
+  flex-wrap: wrap;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* Cards */
+.privacy-card {
+  flex: 1 1 30%;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.privacy-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+}
+
+/* Icon */
+.icon-wrapper {
+  background: #f2f2f2;
+  border-radius: 8px;
+  padding: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.icon-wrapper img {
+  width: 50px;
+  height: 50px;
+}
+
+/* Text */
+.privacy-card h3 {
+  font-size: 1.15rem;
+  font-weight: 600;
+  margin: 0;
+  color: #111;
+  letter-spacing: 0.5px;
+  line-height: 24px;
+}
+
+/* ✅ Mobile view */
+@media (max-width: 768px) {
+  .privacy-container {
+    flex-direction: column;
+    gap: 16px;
+  }
+
+  .privacy-card {
+    flex: 1 1 100%;
+    justify-content: center;
+    padding: 16px;
+    letter-spacing: 0.2px;
+    font-size: 15px;
+  }
+
+  .icon-wrapper img {
+    width: 28px;
+    height: 28px;
+  }
+
+  .privacy-card h3 {
+    font-size: 0.95rem;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .privacy-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+  }
+
+  .privacy-card {
+    width: 95%;             /* ✅ take most of screen width */
+    max-width: 500px;        /* ✅ remove hard 320px limit */
+    margin: 0 auto;
+    flex-direction: row;
+    justify-content: flex-start;
+    align-items: center;
+    gap: 12px;
+    padding: 12px 16px;
+  }
+
+  .icon-wrapper img {
+    width: 32px;
+    height: 30px;
+  }
+
+  .privacy-card h3 {
+    font-size: 14px;
+  margin: 0;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+
+  flex: 1;        /*  allow text to grow and use space */
+  min-width: 0;   /*  fix flexbox text overflow bug */
+  }
+}
+
+
+
+
+
+
+
+
